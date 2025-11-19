@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="475f1ab8-0285-4783-93f6-e9521ca20f62" name="connect.westc.gpuhub.com:45382">
+        <fileTransfer accessType="SFTP" host="connect.westc.gpuhub.com" port="45382" sshConfigId="2276296b-83c3-4b7c-a4fb-332208502f46" sshConfig="root@connect.westc.gpuhub.com:45382 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+      <webServer id="e50fd296-c155-43aa-9760-9b0a3f5b48a5" name="37214">
+        <fileTransfer accessType="SFTP" host="connect.westc.gpuhub.com" port="37214" sshConfigId="0442a671-c035-43be-872e-141d081378e6" sshConfig="&lt;用户名&gt;@&lt;主机&gt;:&lt;端口&gt;">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

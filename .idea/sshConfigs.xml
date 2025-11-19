@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SshConfigs">
+    <configs>
+      <sshConfig authType="PASSWORD" connectionConfig="{&quot;serverAliveInterval&quot;:300}" host="connect.westc.gpuhub.com" id="ea8d257e-3ad7-4efc-98b1-4d46ec55cfa2" port="45382" nameFormat="DESCRIPTIVE" username="root" useOpenSSHConfig="true" />
+      <sshConfig authType="PASSWORD" host="connect.westc.gpuhub.com" id="0442a671-c035-43be-872e-141d081378e6" port="37214" customName="&lt;用户名&gt;@&lt;主机&gt;:&lt;端口&gt;" nameFormat="CUSTOM" username="root" useOpenSSHConfig="true">
+        <option name="customName" value="&lt;用户名&gt;@&lt;主机&gt;:&lt;端口&gt;" />
+      </sshConfig>
+    </configs>
+  </component>
+</project>
